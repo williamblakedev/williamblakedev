@@ -6,5 +6,5 @@ Software engineer at **Dimension Software** in Auckland, New Zealand. I connect 
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
 
 ### Selected work
-- [**ISNCSCI-API**](https://github.com/williamblakedev/ISNCSCI-API): spinal cord injury (ISNCSCI) classification as an API
+- [**SpinalCordProject**](https://github.com/Vrishab17/SpinalCordProject): ISNCSCI spinal cord injury assessment app for Health NZ's Middlemore Spinal Unit (team lead)
 - [**william-blake-portfolio**](https://github.com/williamblakedev/william-blake-portfolio): my portfolio site (Next.js, Tailwind, Vercel)
