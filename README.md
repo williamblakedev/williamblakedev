@@ -6,5 +6,7 @@ Software engineer at **Dimension Software** in Auckland, New Zealand. I connect 
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
 
 ### Selected work
+- [**homelab-mcp**](https://github.com/williamblakedev/homelab-mcp): five MCP servers that let an AI agent run my homelab without a shell, plus an eval that checks it uses them safely
+- [**isncsci-mcp**](https://github.com/williamblakedev/isncsci-mcp): MCP server that classifies spinal cord injury exams with tested code, not the model ([try it](https://williamblake.dev/isncsci))
 - [**SpinalCordProject**](https://github.com/Vrishab17/SpinalCordProject): ISNCSCI spinal cord injury assessment app for Health NZ's Middlemore Spinal Unit (team lead)
 - [**william-blake-portfolio**](https://github.com/williamblakedev/william-blake-portfolio): my portfolio site (Next.js, Tailwind, Vercel)
