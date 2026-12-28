@@ -4,6 +4,9 @@ Software engineer at **Dimension Software** in Auckland, New Zealand. I connect 
 
 - 🌐 Portfolio: [williamblake.dev](https://williamblake.dev)
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
+- 🤗 Hugging Face: [williamblakedev](https://huggingface.co/williamblakedev)
+- ✍️ DEV: [williamblakedev](https://dev.to/williamblakedev)
+- 👋 More about me: [williamblake.dev/about](https://williamblake.dev/about)
 
 ### Selected work
 - [**homelab-mcp**](https://github.com/williamblakedev/homelab-mcp): five MCP servers that let an AI agent run my homelab without a shell, plus an eval that checks it uses them safely
