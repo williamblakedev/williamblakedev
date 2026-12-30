@@ -6,6 +6,7 @@ Software engineer in Auckland, New Zealand. I connect AI to real systems through
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
 - 🤗 Hugging Face: [williamblakedev](https://huggingface.co/williamblakedev)
 - ✍️ DEV: [williamblakedev](https://dev.to/williamblakedev)
+- 📦 npm: [williamblakedev](https://www.npmjs.com/~williamblakedev)
 - 👋 More about me: [williamblake.dev/about](https://williamblake.dev/about)
 
 ### Selected work
