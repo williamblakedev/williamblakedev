@@ -1,6 +1,6 @@
 # William Blake
 
-Software engineer in Auckland, New Zealand. I connect AI to real systems through MCP (Model Context Protocol) servers, and build APIs and full-stack features in SQL, Python, React and TypeScript. My production work covers healthcare and energy.
+Software engineer in Auckland, New Zealand, working on applied AI. **I build AI for work where mistakes matter. Then I try to break it.** I work mostly in Python, TypeScript and SQL, and my production work covers healthcare and energy.
 
 - 🌐 Portfolio: [williamblake.dev](https://williamblake.dev)
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
