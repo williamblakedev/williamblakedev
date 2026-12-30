@@ -1,6 +1,6 @@
 # William Blake
 
-Software engineer in Auckland, New Zealand, working on applied AI. **I build AI that knows when it might be wrong**: it shows where answers came from, gets tested on how it fails, and asks a person when it matters. I work mostly in Python, TypeScript and SQL, and my production work covers healthcare and energy.
+Software engineer in Auckland, New Zealand, working on applied AI. **I build AI for work where mistakes matter. Then I try to break it.** I work mostly in Python, TypeScript and SQL, and my production work covers healthcare and energy.
 
 - 🌐 Portfolio: [williamblake.dev](https://williamblake.dev)
 - 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
