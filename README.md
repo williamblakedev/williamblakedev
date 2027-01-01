@@ -3,7 +3,7 @@
 Software engineer in Auckland, New Zealand, working on applied AI. I build LLM agents, apps and data pipelines. I work mostly in Python, TypeScript and SQL, and my production work covers healthcare and energy.
 
 - 🌐 Portfolio: [williamblake.dev](https://williamblake.dev)
-- 💼 LinkedIn: [linkedin.com/in/williamblake-dev](https://www.linkedin.com/in/williamblake-dev)
+- 💼 LinkedIn: [linkedin.com/in/williamblakedev](https://www.linkedin.com/in/williamblakedev)
 - 🤗 Hugging Face: [williamblakedev](https://huggingface.co/williamblakedev)
 - ✍️ DEV: [williamblakedev](https://dev.to/williamblakedev)
 - 📦 npm: [williamblakedev](https://www.npmjs.com/~williamblakedev)
